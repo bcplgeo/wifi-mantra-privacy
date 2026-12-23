@@ -16,41 +16,61 @@ code { overflow-wrap: anywhere; }
 <body>
 <h1>WiFi Mantra privacy policy</h1>
 <p>Publisher: MannzVerse<br>
-Applies to: WiFi Mantra for Windows<br>
-Last updated: 17 December 2026</p>
-<p>WiFi Mantra keeps the data it collects on your PC. It has no account, no advertising, no telemetry and no cloud sync. MannzVerse does not receive your data.</p>
+Applies to: WiFi Mantra for Windows and WiFi Mantra for Android<br>
+Last updated: 23 December 2026</p>
+<p>WiFi Mantra keeps the data it collects on your own PC or phone. It has no account, no advertising, no telemetry and no cloud sync. MannzVerse does not receive your data, unless you send us an email.</p>
 <h2>What the app collects and why</h2>
 <ul>
-  <li><strong>Connection and Wi-Fi details</strong>, read from Windows: network name (SSID), access point address (BSSID), signal, channel, link speed, security type, IP addresses, router and DNS addresses, and nearby Wi-Fi networks. They are used to show your connection and to suggest improvements.</li>
-  <li><strong>Monitoring results</strong>: ping time, packet loss and DNS response time.</li>
-  <li><strong>Devices on your own network</strong>: IP address, MAC address, name, maker and when each was seen, plus any names, types and trust labels you add. Device scans cover only the local private network your PC is connected to.</li>
+  <li><strong>Connection and Wi-Fi details</strong>, read from Windows or Android: network name (SSID), access point address (BSSID), signal, channel, link speed, security type, IP addresses, router and DNS addresses, and nearby Wi-Fi networks. They are used to show your connection and to suggest improvements.</li>
+  <li><strong>Monitoring results</strong>: response time, packet loss, DNS response time and a Wi-Fi health score.</li>
+  <li><strong>Devices on your own network</strong>: IP address, MAC address where the system allows it, name, maker and when each was seen, plus any names, types and trust labels you add. Device scans cover only the local private network your PC or phone is connected to, never a mobile data network.</li>
+  <li><strong>Room results</strong>: the room names you choose and the signal measured there.</li>
   <li><strong>Router check results</strong>, read from your router's local pages and services. The app does not sign in to your router.</li>
-  <li><strong>Speed-test results</strong>, changes the app made at your request, and your settings.</li>
+  <li><strong>Speed-test results</strong>, changes the app made at your request (Windows only), and your settings.</li>
 </ul>
-<p>Windows may ask for permission to use your location, because Windows treats Wi-Fi details as location information. WiFi Mantra uses the permission only to read Wi-Fi details. It does not work out or store your location. If you refuse, the app still runs, but some Wi-Fi details stay unavailable. You can change this in Windows Settings &gt; Privacy &amp; security &gt; Location.</p>
-<h2>Where the data is stored</h2>
-<p>Everything is stored on your PC, inside your Windows user profile. The Microsoft Store version uses the app's private storage. If an older, non-Store version of WiFi Mantra left a data folder at <code>%LOCALAPPDATA%\WiFiIQ</code>, the Store version uses that folder. Settings &gt; Local data shows the folder name the app uses.</p>
-<p>By default, detailed monitoring samples are kept for 30 days and summaries for 12 months. You can change these periods in Settings.</p>
-<h2>What leaves your PC</h2>
+<h2>Location permission</h2>
+<p>Windows and Android treat Wi-Fi details as location information, so both may ask for permission to use your location. WiFi Mantra uses the permission only to read Wi-Fi details, such as the network name and nearby networks. It does not work out, store or send your location.</p>
 <ul>
-  <li><strong>Connection checks.</strong> The app pings your router and the public address 1.1.1.1 (run by Cloudflare), and looks up the name example.com through your DNS server. These services see your IP address, as with any internet traffic.</li>
-  <li><strong>Speed tests, only after you accept.</strong> Speed tests use Measurement Lab (M-Lab). M-Lab receives your public IP address, the date and time, and the test measurements. <strong>M-Lab publishes this data openly, including your IP address, and keeps it indefinitely.</strong> Automatic tests are off until you turn them on. They run at random times and when your connection gets worse, never more than 4 in 24 hours in total. See the <a href="https://www.measurementlab.net/privacy/">M-Lab privacy policy</a>.</li>
-  <li><strong>Device maker list, only when you press its download button.</strong> The app downloads a public list from the IEEE (standards-oui.ieee.org). Your device list is not sent.</li>
-  <li><strong>Microsoft Store.</strong> Microsoft handles installation, updates, licence checks and purchases under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft privacy statement</a>. WiFi Mantra learns only whether you own the full version and the price to show. It never sees your payment details.</li>
+  <li><strong>Android:</strong> the app asks for precise location "while using the app" and, on Android 13 and later, for nearby Wi-Fi devices. It never asks for location in the background. You can change this in Settings &gt; Apps &gt; WiFi Mantra &gt; Permissions.</li>
+  <li><strong>Windows:</strong> you can change this in Settings &gt; Privacy &amp; security &gt; Location.</li>
 </ul>
-<p>MannzVerse does not sell your data or share it with anyone.</p>
+<p>If you refuse, the app still runs, but some Wi-Fi details stay unavailable.</p>
+<h2>Background checks and notifications (Android)</h2>
+<p>The app can look for new devices on your Wi-Fi and update its home-screen widget while it is closed. It uses Android's own scheduler for this. Notifications about new devices are shown only if you allow them. Turn all of this off in Settings &gt; App behaviour &gt; Keep running in background.</p>
+<h2>Where the data is stored</h2>
+<ul>
+  <li><strong>Android:</strong> in the app's private storage on your phone. It is not included in Android's automatic backup, so it does not move to a new phone.</li>
+  <li><strong>Windows:</strong> on your PC, inside your Windows user profile. The Microsoft Store version uses the app's private storage. If an older, non-Store version of WiFi Mantra left a data folder at <code>%LOCALAPPDATA%\WiFiIQ</code>, the Store version uses that folder. Settings &gt; Local data shows the folder name the app uses.</li>
+</ul>
+<p>By default, detailed monitoring samples are kept for 30 days and summaries for 12 months. On Windows you can change these periods in Settings. Other results stay until you delete them.</p>
+<h2>What leaves your PC or phone</h2>
+<ul>
+  <li><strong>Connection checks.</strong> The app contacts your router and the public address 1.1.1.1 (run by Cloudflare), and looks up the name example.com through your DNS server. During a device scan it may also ask your DNS server for the names of devices on your network. These services see your IP address, as with any internet traffic.</li>
+  <li><strong>Speed tests, only after you accept.</strong> Speed tests use Measurement Lab (M-Lab). M-Lab receives your public IP address, the date and time, the name of the app and the test measurements. <strong>M-Lab publishes this data openly, including your IP address, and keeps it indefinitely.</strong> A public IP address can show roughly where you are, such as your city. Automatic tests are off until you turn them on. They run at random times and, on Windows, when your connection gets worse, never more than 4 in 24 hours in total. See the <a href="https://www.measurementlab.net/privacy/">M-Lab privacy policy</a>.</li>
+  <li><strong>Device maker list, only when you press its download button.</strong> The app downloads a public list from the IEEE (standards-oui.ieee.org). Your device list is not sent.</li>
+  <li><strong>App stores and purchases.</strong> Google Play handles installation, updates and purchases on Android under the <a href="https://policies.google.com/privacy">Google privacy policy</a>. The Microsoft Store does the same on Windows under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft privacy statement</a>. WiFi Mantra learns only whether you own the full version and the price to show. It never sees your payment details.</li>
+  <li><strong>What you choose to send.</strong> Reports, exports and emails leave your device only when you send them. A feedback email started in the Android app contains the app version, Android version and phone model. A feedback email started in the Windows app contains the app version and Windows version. You see all of it before you send it. We use your email only to answer you.</li>
+</ul>
+<p>MannzVerse does not sell your data.</p>
 <h2>Your choices</h2>
 <ul>
-  <li><strong>Export:</strong> use "Export all data (database copy)" in the app. It is free in the demo too.</li>
-  <li><strong>Delete:</strong> use "Delete all my data" in the app. Your settings are kept.</li>
-  <li><strong>Remove everything:</strong> uninstall WiFi Mantra. If you have an older <code>%LOCALAPPDATA%\WiFiIQ</code> folder, delete that folder too.</li>
+  <li><strong>Export:</strong> Settings &gt; Export my data on Android, "Export all data (database copy)" on Windows. It is free in the demo too.</li>
+  <li><strong>Delete:</strong> Settings &gt; Delete my data on Android, "Delete all my data" on Windows. Your settings are kept.</li>
+  <li><strong>Remove everything:</strong> uninstall WiFi Mantra. On Windows, if you have an older <code>%LOCALAPPDATA%\WiFiIQ</code> folder, delete that folder too.</li>
   <li><strong>Stop speed tests:</strong> do not run them, and turn automatic tests off.</li>
 </ul>
 <p>MannzVerse cannot delete results that M-Lab has already published. Contact M-Lab at privacy@measurementlab.net about those.</p>
+<h2>Your rights</h2>
+<p><strong>Who is responsible.</strong> MannzVerse, Bathinda, India, is responsible for the data described here. Contact: <a href="mailto:mannzverse.apps@gmail.com">mannzverse.apps@gmail.com</a></p>
+<p><strong>Why we may process data.</strong> The app processes data on your device to provide the features you use. If you email us, we use your message to answer you, because you asked us to. Speed tests run only with your consent, which you can withdraw at any time by not running them and turning automatic tests off.</p>
+<p><strong>Your rights.</strong> Depending on where you live, including the European Union, the United Kingdom, India and California, you may have the right to access, correct, delete or receive a copy of your personal data, to object to or restrict its use, and to withdraw consent. Because the app keeps your data on your device, you can use most of these rights yourself: Export my data gives you a copy, and Delete my data or uninstalling removes it. For anything we hold, such as your emails, write to <a href="mailto:mannzverse.apps@gmail.com">mannzverse.apps@gmail.com</a> and we will answer within 30 days. You may also complain to the data protection authority in your country.</p>
+<p><strong>Sale and sharing.</strong> We do not sell your personal data and do not share it for advertising, as these terms are used in California law.</p>
+<p><strong>International transfers.</strong> If you run a speed test, M-Lab may process the results in the United States and other countries.</p>
 <h2>Children</h2>
-<p>WiFi Mantra is a general utility. It does not knowingly collect information from children and has no chat, social features or advertising.</p>
+<p>WiFi Mantra is a general utility for adults. It is not aimed at children, does not knowingly collect information from them, and has no chat, social features or advertising.</p>
 <h2>Changes and contact</h2>
 <p>Changes to this policy will be published on this page with a new date.</p>
 <p>Questions: <a href="mailto:mannzverse.apps@gmail.com">mannzverse.apps@gmail.com</a></p>
+<p>Terms of service: <a href="https://bcplgeo.github.io/wifi-mantra-privacy/terms.html">https://bcplgeo.github.io/wifi-mantra-privacy/terms.html</a></p>
 </body>
 </html>
